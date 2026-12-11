@@ -17,25 +17,25 @@
 <p><a href="./">← Hermes Backup</a></p>
 <h1>Privacy policy</h1>
 <p class="meta">Hermes Backup · last updated December 11, 2026</p>
-<p>Hermes Backup is a personal backup tool. Its owner (GitHub user <a href="https://github.com/Apope56">Apope56</a>) runs it on their own computer, with their own Google account. It has no other users.</p>
+<p>Hermes Backup is a personal backup tool. Its owner runs it on their own computer, with their own Google account. It has no other users.</p>
 
 <h2>Google user data it accesses</h2>
 <ul>
-  <li>It uses the Google Drive API with the <code>drive.file</code> scope only. With that scope it can see, create, change and delete only the files and folders Hermes Backup itself created in the owner's Google Drive. It cannot see or open any other file.</li>
+  <li>It uses the Google Drive API with the <code>drive.file</code> scope only. That scope limits it to the files and folders it created itself, or that its owner explicitly opens with it or shares with it. It has no access to the rest of the Drive.</li>
   <li>It does not access Gmail, Contacts, Calendar, Photos, or any other Google data.</li>
 </ul>
 
 <h2>How that data is used</h2>
 <ul>
-  <li>The files it stores are the owner's backups, encrypted on the owner's computer before upload. Only the owner has the key.</li>
-  <li>It uses Google Drive only to store those encrypted files, list them, read them back to check them, and restore from them.</li>
+  <li>The files it stores are the owner's backups. Their contents are encrypted on the owner's computer before upload, and only the owner has the key.</li>
+  <li>It uses Google Drive only to store those files, list them, read them back to check them, and restore from them.</li>
 </ul>
 
 <h2>Storage and sharing</h2>
 <ul>
-  <li>The Google sign-in token is kept only on the owner's computer, in an encrypted configuration file.</li>
-  <li>Data moves only between the owner's computer and Google Drive. Nothing is sent to any other server, and nothing is sold, shared, or used for advertising, analytics, or training AI or machine-learning models.</li>
-  <li>This website sets no cookies and has no trackers or analytics.</li>
+  <li>The Google sign-in token is kept only on the owner's computer, in an encrypted file.</li>
+  <li>Data moves only between the owner's computer and Google Drive. Nothing is sold, shared, or used for advertising, analytics, or training AI or machine-learning models.</li>
+  <li>This website has no cookies, scripts, trackers or analytics. GitHub, which hosts it, keeps standard server logs, such as visitors' IP addresses, for security.</li>
 </ul>
 
 <h2>Limited Use</h2>
@@ -43,8 +43,5 @@
 
 <h2>Removing access and data</h2>
 <p>Access can be revoked at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Deleting the folder Hermes Backup created in Google Drive removes everything it stored.</p>
-
-<h2>Contact</h2>
-<p>Through GitHub: <a href="https://github.com/Apope56">github.com/Apope56</a>.</p>
 </body>
 </html>
