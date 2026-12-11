@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Backup</title>
+<meta name="description" content="Hermes Backup is a personal tool that keeps encrypted backups of its owner's computer in the owner's own Google Drive.">
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2328; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  a { color: #0969da; }
+  code { background: #f2f4f7; padding: .1em .3em; border-radius: 4px; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #59636e; }
+</style>
+</head>
+<body>
+<h1>Hermes Backup</h1>
+<p>Hermes Backup is a personal backup tool. It keeps encrypted backups of one computer in its owner's own Google Drive. Only its owner uses it. It isn't offered to anyone else, and there is nothing to sign up for.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Encrypts every backup on the owner's computer, using <a href="https://restic.net">restic</a>, before anything is uploaded. Google Drive only ever holds encrypted files that can't be read without the owner's password.</li>
+  <li>Uploads those files to one folder in the owner's Google Drive, using <a href="https://rclone.org">rclone</a>, and reads them back to check them or to restore from them.</li>
+  <li>Asks Google only for the <code>drive.file</code> permission. That lets it see and change only the files it created itself, never anything else in the Drive.</li>
+</ul>
+
+<h2>Policies</h2>
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+
+<footer>Maintained by <a href="https://github.com/Apope56">Apope56</a> on GitHub.</footer>
+</body>
+</html>
